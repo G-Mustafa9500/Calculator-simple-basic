@@ -1,0 +1,31 @@
+.main-nav{
+    height: 80px;
+    width: 100%;
+    background-color: coral;
+    display: flex;
+    justify-content: space-around;
+        font-family: sans-serif;
+}
+.links ul{
+    display: flex;
+    list-style: none;
+}
+.links ul li{
+    padding: 20px;
+}
+.links ul li a{
+    text-decoration: none;
+    color: rgb(75, 0, 0);
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.aa{
+    color: orangered;
+    font-size: 12em;
+    text-align: center;
+    width: 100%;
+    display: inline-block;
+    margin-top: 1.2em;
+    justify-content: center;
+}
